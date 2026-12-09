@@ -85,6 +85,8 @@ PATHWAY_PROFILE=full python -m pytest tests
 `tests/regression_lock.json` holds the SHA-256 of every deterministic data file and of the Monte Carlo draws; see
 [tests/README.md](tests/README.md).
 
+Outputs are bit-identical on x86-64 processors with AVX-512; on other processors, floating-point summation order differs and values agree to within 3.3 × 10⁻¹⁴ relative, far below the precision of any reported result.
+
 ## Data and licences
 
 Data frozen on 22 November 2026: building consents to September 2026 (Stats NZ BLD468601); population estimates to the June 2026 quarter (Stats NZ estimated resident population); Stats NZ 2023-base household projections (National family and household projections, released 11 November 2026); Stats NZ Dwelling and household estimates to the March 2026 quarter (on the 2018 Census base; see the limitation "Households 2019-2023"). Later releases are not used.
